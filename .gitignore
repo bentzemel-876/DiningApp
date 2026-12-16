@@ -1,0 +1,21 @@
+# macOS / editors
+.DS_Store
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
+
+# Generated menu data (re-pulled daily; will live in Supabase)
+data/menus/
+data/*.json
+prototype/menus.js
+
+# Node (for the Next.js app later)
+node_modules/
+.next/
